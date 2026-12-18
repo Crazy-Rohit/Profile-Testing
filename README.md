@@ -29,7 +29,7 @@
 ## 🧑‍💻 About Me
 
 <p align="center">
-  <img src="assets/about-card.svg" width="100%" alt="Rohit Manna — Associate AI Engineer" />
+  <img src="assets/profile-card.svg" width="100%" alt="Rohit Manna — Associate AI Engineer" />
 </p>
 
 I'm a Computer Science graduate (B.Tech) from Symbiosis University of Applied Sciences, Indore, with a CGPA of **9.84/10**. I'm passionate about building AI-powered systems, scalable backend APIs, and full-stack web applications.
