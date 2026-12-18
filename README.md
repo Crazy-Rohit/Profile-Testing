@@ -4,7 +4,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Building+intelligent+backend+systems;ML+Pipelines+%7C+REST+APIs+%7C+NLP;Hackathon+Winner+%7C+IEEE+Published+Researcher;Open+to+Full-Time+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#skills"><b>Skills</b></a> &nbsp;·&nbsp;
+  <a href="#experience"><b>Experience</b></a> &nbsp;·&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#publications"><b>Publications</b></a> &nbsp;·&nbsp;
+  <a href="#certifications"><b>Certifications</b></a> &nbsp;·&nbsp;
+  <a href="#stats"><b>Stats</b></a> &nbsp;·&nbsp;
+  <a href="#connect"><b>Connect</b></a>
 </p>
 
 <p align="center">
@@ -17,38 +24,21 @@
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
 
+<a id="about"></a>
+
 ## 🧑‍💻 About Me
 
-<table>
-  <tr>
-    <td width="40%" align="center" valign="top">
-      <img src="assets/profile-card.svg" width="320" alt="Rohit Manna" />
-    </td>
-    <td width="60%" valign="top">
-
-```python
-class RohitManna:
-    role      = "Associate AI Engineer @ Healthplans.ai"
-    education = "B.Tech CSE, Symbiosis University, Indore (CGPA 9.84)"
-    focus     = ["Machine Learning", "NLP", "Backend APIs", "Full Stack"]
-    wins      = ["IEEE Published", "Hackathon Winner", "AWS & Azure Certified"]
-    open_to   = "Full-Time roles in AI/ML and Full Stack"
-```
+<p align="center">
+  <img src="assets/about-card.svg" width="100%" alt="Rohit Manna — Associate AI Engineer" />
+</p>
 
 I'm a Computer Science graduate (B.Tech) from Symbiosis University of Applied Sciences, Indore, with a CGPA of **9.84/10**. I'm passionate about building AI-powered systems, scalable backend APIs, and full-stack web applications.
 
 Currently working as an **Associate AI Engineer at Healthplans.ai**, I've published research papers across IEEE and IJIES, won hackathons, and shipped production-grade ML systems.
 
-<img src="https://img.shields.io/badge/CGPA-9.84%2F10-2ea043?style=flat-square&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Publications-5-8957e5?style=flat-square&logo=ieee&logoColor=white" />
-<img src="https://img.shields.io/badge/Hackathons-Winner-f78166?style=flat-square&logo=devpost&logoColor=white" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-2F81F7?style=flat-square" />
-
-    </td>
-  </tr>
-</table>
-
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
+
+<a id="skills"></a>
 
 ## 🛠️ Tech Stack
 
@@ -65,6 +55,8 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 [![Tools](https://skillicons.dev/icons?i=mongodb,mysql,firebase,azure,aws,git,github,postman&theme=dark&perline=8)](https://skillicons.dev)
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
+
+<a id="experience"></a>
 
 ## 💼 Experience
 
@@ -117,6 +109,8 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
 
+<a id="projects"></a>
+
 ## 🌟 Featured Projects
 
 <table>
@@ -145,22 +139,33 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
   </tr>
 </table>
 
-**🛡️ [InnerWall — Insider Threat Detection System](https://github.com/Crazy-Rohit/Innerwall-Insider-Threat-Detection-System)** &nbsp;`Python · MongoDB · ML`
+<details open>
+<summary><b>🛡️ InnerWall — Insider Threat Detection System</b> &nbsp;<code>Python · MongoDB · ML</code></summary>
 
 - 6-phase pipeline generating **20+ behavioral security metrics**
 - Encrypted logging, offline sync, ML anomaly scoring and a real-time dashboard
+- 🔗 [View repository](https://github.com/Crazy-Rohit/Innerwall-Insider-Threat-Detection-System)
+</details>
 
-**✈️ [YatraMate — Travel Booking Platform](https://github.com/Crazy-Rohit/YatraMate)** &nbsp;`Flask · Python · HTML · CSS · JS`
+<details open>
+<summary><b>✈️ YatraMate — Travel Booking Platform</b> &nbsp;<code>Flask · Python · HTML · CSS · JS</code></summary>
 
 - Sleek travel website with an animated landing page
 - Secure email OTP login and session-based itinerary booking
+- 🔗 [View repository](https://github.com/Crazy-Rohit/YatraMate)
+</details>
 
-**🪐 [Interactive 3D Solar System](https://github.com/Crazy-Rohit/Solar-System)** &nbsp;`Three.js · JavaScript · WebGL`
+<details open>
+<summary><b>🪐 Interactive 3D Solar System</b> &nbsp;<code>Three.js · JavaScript · WebGL</code></summary>
 
 - Immersive 3D simulation with realistic planet textures and orbital motion
 - Bloom effects, background music and an interactive user interface
+- 🔗 [View repository](https://github.com/Crazy-Rohit/Solar-System)
+</details>
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
+
+<a id="publications"></a>
 
 ## 📚 Publications
 
@@ -183,24 +188,31 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
 
+<a id="certifications"></a>
+
 ## 🏅 Certifications
 
-### ☁️ Microsoft Azure
+<details open>
+<summary><b>☁️ Microsoft Azure</b></summary>
 
 | Certification | Date | Credential |
 |---------------|------|------------|
 | Microsoft Certified: Azure Fundamentals (AZ-900) | Jun 2025 | [View ↗](https://learn.microsoft.com/api/credentials/share/en-us/RohitManna-2646/62BAFFE3F806268B?sharingId=D5CA240A4B3E5178) |
 | Microsoft Certified: Azure AI Fundamentals (AI-900) | Jun 2024 | [View ↗](https://learn.microsoft.com/api/credentials/share/en-us/RohitManna-2646/7DE504C36C57B016?sharingId) |
 | Microsoft Certified: Azure Data Fundamentals (DP-900) | Mar 2024 | [View ↗](https://www.credly.com/badges/565c514e-8f6d-4118-b893-6c0bcbde4a8f/public_url) |
+</details>
 
-### ☁️ Amazon Web Services
+<details open>
+<summary><b>☁️ Amazon Web Services</b></summary>
 
 | Certification | Date | Credential |
 |---------------|------|------------|
 | AWS Academy Graduate — Data Engineering | Oct 2025 | [View ↗](https://www.credly.com/badges/250e2d7f-57b5-4f40-8bf4-66b9d2c93843/public_url) |
 | AWS Academy Graduate — Cloud Foundations | Mar 2025 | [View ↗](https://www.credly.com/badges/a442ff68-245d-436f-895d-2c377ce1966f/public_url) |
+</details>
 
-### 🎓 Wadhwani Foundation
+<details open>
+<summary><b>🎓 Wadhwani Foundation</b></summary>
 
 | Certification | Credential |
 |---------------|------------|
@@ -208,6 +220,7 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 | 21st Century Employability Skills Program – Advanced | [View ↗](https://web.certificate.wfglobal.org/en/certificate?certificateId=65807edf8c30de8667c02de4) |
 | 21st Century Employability Skills Program – Intermediate | [View ↗](https://web.certificate.wfglobal.org/en/certificate?certificateId=657301b18c30de8667bdea34) |
 | Core Employability Skills | [View ↗](https://web.certificate.wfglobal.org/en/certificate?certificateId=657301f38c30de8667bdea4c) |
+</details>
 
 ## 🎓 Education
 
@@ -215,6 +228,8 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 **CGPA: 9.84 / 10**
 
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
+
+<a id="stats"></a>
 
 ## 📊 GitHub Stats
 
@@ -227,17 +242,9 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Crazy-Rohit&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Crazy-Rohit&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Crazy-Rohit&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
-</p>
-
 <p align="center"><img src="assets/divider.svg" width="80%" alt="" /></p>
+
+<a id="connect"></a>
 
 ## 🤝 Connect with Me
 
@@ -253,5 +260,5 @@ Currently working as an **Associate AI Engineer at Healthplans.ai**, I've publis
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2F81F7&height=120&section=footer&reversal=true" width="100%" alt="Footer" />
+  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 </p>
